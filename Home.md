@@ -11,7 +11,7 @@ O Padrão Singleton pode ser instanciada e usada apenas quando necessário, dife
 ###Conclusão
 
 O Padrão Singleton é utilizado quando necessita-se de um ponto único para criação de uma instância de classe e quando precisamos de apenas uma instância de uma classe. O Padrão Singleton é utilizado em diversos aplicativos e projetos de software como em Drivers que precisam de um ponto de acesso único e global para gerenciar diversos recursos. Tem-se diversas formas de implementar o padrão Singleton e deve-se optar pela implementação que melhor atende aos requisitos da aplicação
-
+![](C:\Users\Paulo\Desktop\Sem título)
 
 
 
