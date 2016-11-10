@@ -1,1 +1,0 @@
-![](![Uploading C:\Users\Paulo\Desktop\Sem título)]())
